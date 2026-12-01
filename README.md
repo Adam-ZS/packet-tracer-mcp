@@ -11,6 +11,12 @@
   <a href="https://github.com/Adam-ZS/packet-tracer-mcp/stargazers"><img src="https://img.shields.io/github/stars/Adam-ZS/packet-tracer-mcp?style=flat&color=ffcd69" alt="GitHub stars" /></a>
 </p>
 
+<div align="center">
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/adam-zs-packet-tracer-mcp-p82sn7?v=dd01ee498991102febb90b6aa356b19b)](https://m8ven.ai/mcp/adam-zs-packet-tracer-mcp-p82sn7?s=readme)
+
+</div>
+
 <p align="center">
   <a href="https://github.com/Adam-ZS/packet-tracer-mcp/releases/latest"><strong>Download latest release</strong></a> ·
   <a href="#quick-start">Quick start</a> ·
