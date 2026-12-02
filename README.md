@@ -101,6 +101,10 @@ Tracer. Live operation was tested on Linux/X11.
 4. Reconnect the client. Check that it can call `pt_status` and that
    `extension_alive` is true. Then try the [starter LAN](#build-your-first-lan).
 
+   If `extension_alive` is false, check that the Control Center module is
+   running in Packet Tracer. Rerun `pt-evidence doctor --live` from the
+   activated environment or use the [setup troubleshooting guide](docs/TROUBLESHOOTING.md).
+
 The server uses local stdio and the Control Center file mailbox. It needs
 no AI provider API key of its own. To override mailbox discovery or enable the
 optional Linux desktop controls, see [configuration](docs/CONFIGURATION.md).
